@@ -62,8 +62,7 @@ function checkCookie() {
       setCookie("last_self_localised_at", their_location, 0.5);
 
 
-      document.getElementById('salutation').innerText = 'Hello ' + user + ', welcome to Webcomm!'
-
+      document.getElementById('salutation').innerText = 'Hello ' + user + ', welcome to my travel diary!'   
       document.getElementById('salutation').style.backgroundColor = "antiquewhite";
     }
   }
