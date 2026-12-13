@@ -58,6 +58,6 @@ format:
 I used Claude as a learning and productivity aid for:
 
 - guidance on GitHub
-- starting code for the navigation, hero, cards, canyon pages, carousel and lightbox, which I adapted
+- starting code for the navigation, hero, cards, carousel and lightbox, which I adapted
 - help with image conversion and with structuring
 - code review and suggestions
