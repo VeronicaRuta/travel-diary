@@ -40,8 +40,23 @@ format:
 - **Test on different screens:** the cookie popup on the home page behaved differently on different screen sizes, so I studied media queries and checked the site at several widths.
 - **Code that runs is not always a good layout:** several times my code worked, but the layout looked wrong. I learned to check the result in the browser after every change.
 
+## What's next for me
+
+- I enjoyed learning HTML, CSS and JavaScript
+- I want to keep learning, to build more professional websites
+- I am a creative person: I want to combine design and code
+
 ## Social presence
 
 - **Instagram:** [@veronicarutaa](https://www.instagram.com/veronicarutaa/)
 - **GitHub:** [VeronicaRuta](https://github.com/VeronicaRuta)
 - **LinkedIn:** [Veronica Ruta](https://www.linkedin.com/in/veronica-ruta-159b20262/)
+
+## AI use
+
+I used Claude as a learning and productivity aid for:
+
+- guidance on GitHub
+- starting code for the navigation, hero, cards, canyon pages, carousel and lightbox, which I adapted
+- help with image conversion and with structuring
+- code review and suggestions
