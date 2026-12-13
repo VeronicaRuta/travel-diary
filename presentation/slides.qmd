@@ -1,6 +1,6 @@
 ---
 title: "My Travel Diary"
-subtitle: "Web Communication exam project"
+subtitle: "Web Communication exam project - 2026/2027"
 author: "Veronica Ruta"
 format:
   revealjs:
