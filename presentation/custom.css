@@ -1,0 +1,26 @@
+.reveal {
+  background-color: #faf6f0;
+  color: #3b2f2f;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  color: #c8553d;
+}
+
+.reveal a {
+  color: #c8553d;
+}
+
+.reveal a:hover {
+  color: #3b2f2f;
+}
+
+.reveal strong {
+  color: #3b2f2f;
+}
+
+.reveal .slide-number {
+  color: #3b2f2f;
+}
