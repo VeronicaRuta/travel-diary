@@ -20,20 +20,23 @@ This website showcases my July 2023 road trip across the USA and is designed for
 ## Technologies
 
 - HTML with semantic tags (header, nav, main, section, article, footer)
-- CSS in an external stylesheet (css/mystyle.css)
-- JavaScript for the photo carousel on the canyon pages
-- Flexbox for the navigation menu and the responsive photo cards
-- Google Fonts (Playfair Display, Lato)
+- CSS in an external stylesheet (css/mystyle.css), with media queries for small screens
+- Water.css as a base style, customised with my own CSS
+- Flexbox for the navigation menu, the cards and the carousel
+- JavaScript for the photo carousel, the lightbox popup and a cookie-based greeting
 - Git and GitHub for version control, GitHub Pages for publishing
 - Visual Studio Code as editor
 - W3C Markup Validator, to check the HTML.
 
+## Cookies
+
+The home page stores the visitor's first name in a cookie for one day, only to show a greeting.
+
 ## Credits
 
 - Photos: all photos were taken by me and converted from PNG to JPG with [ILoveIMG](https://www.iloveimg.com/).
-- Icons: GitHub icon from [Bootstrap Icons](https://icons.getbootstrap.com/).
-- Icons: GitHub and LinkedIn icons from [Bootstrap Icons](https://icons.getbootstrap.com/).
-- Water.CSS
+- CSS: [Water.css](https://watercss.kognise.dev/).
+- Icons: GitHub and LinkedIn icons from [Bootstrap Icons](https://icons.getbootstrap.com/) (MIT license).
 
 ## AI use
 
