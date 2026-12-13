@@ -39,3 +39,9 @@ format:
 - **Save first, debug later:** unsaved files broke my carousel and my slides. Now I check this first.
 - **Test on different screens:** the cookie popup on the home page behaved differently on different screen sizes, so I studied media queries and checked the site at several widths.
 - **Code that runs is not always a good layout:** several times my code worked, but the layout looked wrong. I learned to check the result in the browser after every change.
+
+## Social presence
+
+- **Instagram:** [@veronicarutaa](https://www.instagram.com/veronicarutaa/)
+- **GitHub:** [VeronicaRuta](https://github.com/VeronicaRuta)
+- **LinkedIn:** [Veronica Ruta](https://www.linkedin.com/in/veronica-ruta-159b20262/)
