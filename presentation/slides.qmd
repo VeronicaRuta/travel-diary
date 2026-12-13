@@ -15,3 +15,12 @@ format:
 - **Focus:** the American Southwest: Grand Canyon, Antelope Canyon, Bryce Canyon
 - **For whom:** travel enthusiasts who enjoy discovering places through personal experiences
 - **Goal:** to inspire visitors and give them a glimpse of the places I have explored
+
+## Technologies
+
+- **HTML:** semantic tags (header, nav, main, section, article, footer)
+- **CSS:** external stylesheet, media queries for small screens
+- **Water.css:** base style, customised with my own CSS
+- **Flexbox:** menu, cards and carousel
+- **JavaScript:** carousel, lightbox popup, cookie greeting
+- **Git and GitHub Pages:** version control and publishing
