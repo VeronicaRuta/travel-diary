@@ -33,3 +33,9 @@ format:
 - **img/:** photos, one folder per canyon, plus the hero image
 - **presentation/:** this presentation (`.qmd` and `.html`)
 - **README.md and LICENSE:** project description, credits, technologies and MIT licence
+
+## Lessons Learnt
+
+- **Save first, debug later:** unsaved files broke my carousel and my slides. Now I check this first.
+- **Test on different screens:** the cookie popup on the home page behaved differently on different screen sizes, so I studied media queries and checked the site at several widths.
+- **Code that runs is not always a good layout:** several times my code worked, but the layout looked wrong. I learned to check the result in the browser after every change.
