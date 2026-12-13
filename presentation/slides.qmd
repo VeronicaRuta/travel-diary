@@ -24,3 +24,12 @@ format:
 - **Flexbox:** menu, cards and carousel
 - **JavaScript:** carousel, lightbox popup, cookie greeting
 - **Git and GitHub Pages:** version control and publishing
+
+## Repository structure
+
+- **Pages:** `index.html` (hero and three canyon cards), plus one page per canyon
+- **css/:** `mystyle.css`, my styles on top of Water.css
+- **js/:** `script.js` (carousel and lightbox), `cookies.js` (greeting)
+- **img/:** photos, one folder per canyon, plus the hero image
+- **presentation/:** this presentation (`.qmd` and `.html`)
+- **README.md and LICENSE:** project description, credits, technologies and MIT licence
