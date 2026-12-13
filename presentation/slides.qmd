@@ -11,5 +11,7 @@ format:
 
 ## The idea
 
-My Travel Diary is a personal travel website where I share stories and photographs from my trips. The website focuses on some of the most beautiful places in the American Southwest, including the Grand Canyon, Antelope Canyon and Bryce Canyon.
-It is designed for travel enthusiasts and people who enjoy discovering new destinations through personal experiences, photographs and travel stories. Its aim is to inspire visitors and give them a glimpse of the places I have explored.
+- **What:** a personal travel website with stories and photos from my trips
+- **Focus:** the American Southwest: Grand Canyon, Antelope Canyon, Bryce Canyon
+- **For whom:** travel enthusiasts who enjoy discovering places through personal experiences
+- **Goal:** to inspire visitors and give them a glimpse of the places I have explored
